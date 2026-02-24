@@ -1,0 +1,28 @@
+﻿#image-photo {
+    width: 200px;
+    margin: 2rem 0;
+    border-radius: 30%
+}
+
+#image-dot-net {
+    width: 400px;
+}
+
+.bg-indigo {
+    background-color: #621fe5
+}
+
+.welcome {
+    color: white;
+    margin: 4rem 0 8rem 0;
+}
+
+.welcome h1 {
+    margin-bottom: 1rem;
+}
+
+.welcome p {
+    font-size: 1.25rem;
+    line-height: 1.4;
+    font-family: sans-serif;
+}
