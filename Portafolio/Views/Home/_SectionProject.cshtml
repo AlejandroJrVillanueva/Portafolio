@@ -1,0 +1,26 @@
+﻿@model IEnumerable<ProjectViewModel>
+
+@if (Model is not null)
+{
+    <div class="text-center pt-5">
+        <h1> My works recently</h1>
+        <p>Here you can see some of my most recent work.</p>
+    </div>
+
+    <div class="container">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            @foreach (var item in Model)
+            {
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="@item.ImageUrl" alt="no image" />
+                        <div class="card-body">
+                            <h5 class="card-title">@item.Title</h5>
+                            <p class="card-text">@item.Description</p>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+}
