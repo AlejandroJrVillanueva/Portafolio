@@ -18,14 +18,15 @@ namespace Portafolio.Controllers
 
         public IActionResult Index()
         {
-            var projects = _projectRepository.GetProjects().Take(3).ToList();
+            var projects = _projectRepository.GetProjects().Take(2).ToList();
             var model =  new HomeIndexViewModel() { Projects = projects};
             return View(model);
         }
 
-        public IActionResult Privacy()
+        public IActionResult Projects()
         {
-            return View();
+            var projects = _projectRepository.GetProjects();
+            return View(projects);
         }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
